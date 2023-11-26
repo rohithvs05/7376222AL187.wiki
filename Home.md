@@ -1,3 +1,4 @@
+
 Welcome to the 7376222AL187 wiki!
  installing  node js using node -v, npm -v command
 
@@ -5,4 +6,5 @@ Welcome to the 7376222AL187 wiki!
 
 ![Screenshot (210)](https://github.com/rohithvs05/7376222AL187/assets/145833119/ffb2b4c8-1120-4708-bb82-02cb051c655e)
 
+![Screenshot (212)](https://github.com/rohithvs05/7376222AL187/assets/145833119/53b87338-4607-40d5-b110-5f1a89e859c4)
 
