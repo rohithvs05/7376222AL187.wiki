@@ -16,3 +16,4 @@ Welcome to the 7376222AL187 wiki!
 ![Screenshot (195)](https://github.com/rohithvs05/7376222AL187/assets/145833119/7beab66f-177a-4164-ab67-5505c4d196a1)
 ![Screenshot (227)](https://github.com/rohithvs05/7376222AL187/assets/145833119/a87d074a-9c5e-4a32-8299-772db705c7b6)
 ![Screenshot (228)](https://github.com/rohithvs05/7376222AL187/assets/145833119/d7ff6aca-65ff-4249-bd3a-ca8f5a5c4cac)
+![Screenshot (230)](https://github.com/rohithvs05/7376222AL187/assets/145833119/edbe5396-574d-497a-acb5-96a343e4aba9)
